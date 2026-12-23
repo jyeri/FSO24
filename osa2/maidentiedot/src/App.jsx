@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import Filter from './components/Filter';
 import Countries from './components/Countries';
 import countryService from './services/countries';
-import './app.css';
+import './App.css';
 
 const App = () => {
   const [countries, setCountries] = useState([]);

@@ -4,7 +4,7 @@ import PersonForm from './components/PersonForm';
 import Persons from './components/Persons';
 import personService from './services/persons';
 import Notification from './components/Notification';
-import './app.css';
+import './App.css';
 
 const App = () => {
   const [persons, setPersons] = useState([]);
